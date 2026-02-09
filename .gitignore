@@ -1,0 +1,10 @@
+.venv
+__pycache__
+logs
+png_folder
+session_manager.json
+test.py
+test2.py
+test3.py
+test4.py
+backend.drawio

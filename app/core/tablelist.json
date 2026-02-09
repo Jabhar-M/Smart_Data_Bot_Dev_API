@@ -1,0 +1,49 @@
+{
+    "datahub": [
+
+    "pri_main_data",
+    "pri_contacts",
+    "pri_companies",
+    "pri_timesheets",
+
+    "rp_job_code_data",
+    "rp_goals_details",
+    "rp_company",
+    "rp_learning_management",
+    "rp_turnover_rate",
+    "rp_leave_balances",
+    "rp_org_chart",
+    "rp_leave_requests",
+    "rp_compensation",
+
+    "hs_meetings",
+    "hs_tasks",
+    "hs_notes",
+    "hs_calls",
+    "hs_emails",
+    "hs_deal",
+    "hs_owners",
+
+    "jd_contacts_notes",
+    "jd_new_updated_jobs",
+    "jd_billingrecords",
+    "jd_candidate_qualifications",
+    "jd_activity_records",
+    "jd_candidate_notes",
+    "jd_job_alerts",
+
+    "bc_chart_of_accounts",
+    "bc_gl_budget_entries",
+    "bc_posted_purchase_invoice",
+    "bc_posted_sales_invoices",
+    "bc_posted_sales_invoiceline",
+    "bc_ledger_entries",
+    "bc_vendor_customer",
+
+    "sharepoint_data",
+
+    "emails_recipients", 
+    "emails"
+]
+
+}
